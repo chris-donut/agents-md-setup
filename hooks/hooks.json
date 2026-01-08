@@ -1,0 +1,15 @@
+{
+  "PostToolUse": [
+    {
+      "matcher": "Bash",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/setup-agents-md.sh --skip-if-exists",
+          "timeout": 30,
+          "condition": "/\\bgit\\s+(init|clone)\\b/.test(input.command)"
+        }
+      ]
+    }
+  ]
+}

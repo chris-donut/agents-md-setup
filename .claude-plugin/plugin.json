@@ -1,0 +1,10 @@
+{
+  "name": "agents-md-setup",
+  "version": "0.1.0",
+  "description": "Automatically adds and manages AGENTS.md configuration file in git repositories",
+  "author": {
+    "name": "chris",
+    "email": "chris@example.com"
+  },
+  "keywords": ["agents", "configuration", "automation", "git"]
+}
