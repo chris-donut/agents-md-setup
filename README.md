@@ -29,7 +29,7 @@ For team members who want to use this plugin:
 1. Clone the repository into your plugins directory:
    ```bash
    cd ~/.claude/plugins/
-   git clone [REPO_URL] agents-md-setup
+   git clone https://github.com/chris-donut/agents-md-setup.git agents-md-setup
    ```
 
 2. Customize your name in `scripts/setup-agents-md.sh` (line 12)

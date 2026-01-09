@@ -10,10 +10,10 @@ Clone this repository into your Claude Code plugins directory:
 
 ```bash
 cd ~/.claude/plugins/
-git clone [YOUR_REPO_URL_HERE] agents-md-setup
+git clone https://github.com/chris-donut/agents-md-setup.git agents-md-setup
 ```
 
-Replace `[YOUR_REPO_URL_HERE]` with the actual GitHub repository URL.
+Replace `https://github.com/chris-donut/agents-md-setup.git` with the actual GitHub repository URL.
 
 ### Step 2: Customize Your Name
 
